@@ -1,7 +1,7 @@
 [workspace]
 members = [
-    "zeroclaw-api",
-    "zeroclaw-solana",
+    "aegis-api",
+    "aegis-solana",
 ]
 resolver = "2"
 

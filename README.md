@@ -1,8 +1,11 @@
-# ZeroClaw Solana Plugin 🦞⚡
+# Aegis Solana Plugin 🛡️⚡
 
-Official WASM (`wasm32-wasip2`) Solana plugin crate for the **ZeroClaw AI Commerce Framework**.
+> ℹ️ **Notice: Official Rename**  
+> This package and repository was officially renamed from `zeroclaw-solana` / `zeroclaw-api` to **`aegis-solana`** and **`aegis-api`**.
 
-This package provides zero-trust, fail-closed tools for Solana token risk analysis, Policy-as-Code spend limit enforcement, and unsigned Solana Pay transaction generation.
+Official WASM (`wasm32-wasip2`) Solana plugin crate and kernel API for the **Aegis AI Agent Framework**.
+
+`aegis-solana` provides zero-trust, fail-closed tools for Solana token risk analysis, Policy-as-Code spend limit enforcement, and unsigned Solana Pay transaction generation.
 
 ---
 
@@ -18,18 +21,18 @@ This package provides zero-trust, fail-closed tools for Solana token risk analys
 
 ## 🛠️ Building for WASM
 
-To build the WASM component binary for ZeroClaw runtime deployment:
+To build the WASM component binary for Aegis runtime deployment:
 
 ```bash
 # Add the WebAssembly target
 rustup target add wasm32-wasip2
 
 # Compile release binary
-cargo build --release --package zeroclaw-solana --target wasm32-wasip2
+cargo build --release --package aegis-solana --target wasm32-wasip2
 ```
 
 The output `.wasm` file will be generated at:
-`target/wasm32-wasip2/release/zeroclaw_solana.wasm`
+`target/wasm32-wasip2/release/aegis_solana.wasm`
 
 ---
 
@@ -45,7 +48,7 @@ cargo test --workspace
 
 ## 📦 Cargo Package
 
-To generate `.crate` package archives for distribution:
+To generate `.crate` package archives (`aegis-api-0.1.0.crate` and `aegis-solana-0.1.0.crate`):
 
 ```bash
 cargo package --workspace
@@ -55,4 +58,4 @@ cargo package --workspace
 
 ## 📄 License
 
-Licensed under the [MIT License](LICENSE). Built for Superteam Brasil × ZeroClaw Labs. 🇧🇷
+Licensed under the [MIT License](LICENSE). Built for Superteam Brasil × Aegis Labs. 🇧🇷

@@ -1,6 +1,6 @@
-//! ZeroClaw API Kernel Traits
+//! Aegis API Kernel Traits (Formerly ZeroClaw API)
 //!
-//! This crate defines the microkernel interfaces for the ZeroClaw AI Agent Framework.
+//! This crate defines the microkernel interfaces for the Aegis Solana AI Agent Framework.
 //! In accordance with the project philosophy, these traits enforce strict type definitions
 //! and explicitly separate execution results from security boundaries.
 

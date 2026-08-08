@@ -1,4 +1,4 @@
-//! Solana Plugin for ZeroClaw
+//! Solana Plugin for Aegis AI Framework (Formerly ZeroClaw Solana)
 //!
 //! Implements the `Tool` trait to allow AI interactions with the Solana blockchain.
 //! Strictly adheres to the fail-closed and zero-key exposure mandates.
@@ -6,10 +6,10 @@
 pub mod risk;
 
 use crate::risk::{evaluate_token_risk, RiskScore, TokenMetadata};
+use aegis_api::{CryptographicReceipt, Tool, ToolContext, ToolResult};
 use serde_json::json;
 use solana_pubkey::Pubkey;
 use std::str::FromStr;
-use zeroclaw_api::{CryptographicReceipt, Tool, ToolContext, ToolResult};
 
 /// A tool for fetching a token risk check or generating an unsigned transaction.
 #[derive(Debug, Default)]

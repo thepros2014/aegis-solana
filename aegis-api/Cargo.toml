@@ -1,10 +1,10 @@
 [package]
-name = "zeroclaw-api"
+name = "aegis-api"
 version = "0.1.0"
 edition = "2021"
-description = "Kernel API traits for the ZeroClaw AI Framework"
+description = "Aegis Kernel API traits for Solana AI Agent Framework (formerly zeroclaw-api)"
 license = "MIT"
-repository = "https://github.com/thepros2014/zeroclaw-solana"
+repository = "https://github.com/thepros2014/aegis-solana"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
