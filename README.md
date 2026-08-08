@@ -1,61 +1,41 @@
-# Aegis Solana Plugin 🛡️⚡
+# Aegis Microkernel API (`aegis-api`) 🛡️⚡
 
-> ℹ️ **Notice: Official Rename**  
-> This package and repository was officially renamed from `zeroclaw-solana` / `zeroclaw-api` to **`aegis-solana`** and **`aegis-api`**.
+The microkernel interface and security trait definitions for the **Aegis AI Agent Framework**.
 
-Official WASM (`wasm32-wasip2`) Solana plugin crate and kernel API for the **Aegis AI Agent Framework**.
-
-`aegis-solana` provides zero-trust, fail-closed tools for Solana token risk analysis, Policy-as-Code spend limit enforcement, and unsigned Solana Pay transaction generation.
+This repository branch (`api`) provides core trait interfaces for tool execution, cryptographic audit receipts, policy enforcement, durable memory logging, and LLM provider interfaces.
 
 ---
 
-## 🚀 Features
+## 🛠️ Traits & Types
 
-- **Token Risk Engine**: Pure-function evaluation of mint authority, freeze authority, and top-holder concentration.
-- **Solana Pay Integration**: Generates unsigned Solana Pay transaction URLs with embedded Semantic Intent (`&message=...`).
-- **Policy-as-Code Engine**: In-line validation of maximum spend limits (`MAX_SPEND=<amount>`) prior to transaction payload generation.
-- **Strict WASM Runtime Support**: Targetable to `wasm32-wasip2` using `waki` HTTP capabilities.
-- **Fail-Closed Security**: Missing parameters or policy violations immediately halt execution and log signed Ed25519 receipts.
+- **`Tool`**: Interface for fail-closed, zero-trust AI tools.
+- **`ToolContext`**: Execution context carrying persistent Ed25519 identity key bytes.
+- **`ToolResult`**: Standardized execution result with output, error reporting, and optional cryptographic receipts.
+- **`CryptographicReceipt`**: Ed25519 payload signatures for immutable audit trails.
+- **`Memory`**: Durable logging interface for tool execution audit trails.
+- **`Provider`**: Microkernel abstraction for LLM tool call generation.
 
 ---
 
-## 🛠️ Building for WASM
+## 📦 Usage
 
-To build the WASM component binary for Aegis runtime deployment:
+Add `aegis-api` to your `Cargo.toml`:
 
-```bash
-# Add the WebAssembly target
-rustup target add wasm32-wasip2
-
-# Compile release binary
-cargo build --release --package aegis-solana --target wasm32-wasip2
+```toml
+[dependencies]
+aegis-api = "0.1.0"
 ```
-
-The output `.wasm` file will be generated at:
-`target/wasm32-wasip2/release/aegis_solana.wasm`
 
 ---
 
 ## 🧪 Testing
 
-Run standard unit tests across the workspace:
-
 ```bash
-cargo test --workspace
-```
-
----
-
-## 📦 Cargo Package
-
-To generate `.crate` package archives (`aegis-api-0.1.0.crate` and `aegis-solana-0.1.0.crate`):
-
-```bash
-cargo package --workspace
+cargo test --package aegis-api
 ```
 
 ---
 
 ## 📄 License
 
-Licensed under the [MIT License](LICENSE). Built for Superteam Brasil × Aegis Labs. 🇧🇷
+Licensed under the [MIT License](LICENSE). Built for Aegis Labs & Superteam Brasil. 🇧🇷

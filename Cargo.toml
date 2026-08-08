@@ -1,7 +1,6 @@
 [workspace]
 members = [
     "aegis-api",
-    "aegis-solana",
 ]
 resolver = "2"
 
