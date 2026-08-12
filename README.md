@@ -1,6 +1,6 @@
 # Aegis Solana Plugin 🛡️⚡
 
-> ℹ️ **Notice: Official Rename**  
+> **Notice: Official Rename**  
 > This package and repository was officially renamed from `zeroclaw-solana` / `zeroclaw-api` to **`aegis-solana`** and **`aegis-api`**.
 
 Official WASM (`wasm32-wasip2`) Solana plugin crate and kernel API for the **Aegis AI Agent Framework**.
@@ -9,7 +9,7 @@ Official WASM (`wasm32-wasip2`) Solana plugin crate and kernel API for the **Aeg
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Token Risk Engine**: Pure-function evaluation of mint authority, freeze authority, and top-holder concentration.
 - **Solana Pay Integration**: Generates unsigned Solana Pay transaction URLs with embedded Semantic Intent (`&message=...`).
@@ -19,7 +19,7 @@ Official WASM (`wasm32-wasip2`) Solana plugin crate and kernel API for the **Aeg
 
 ---
 
-## 🛠️ Building for WASM
+## Building for WASM
 
 To build the WASM component binary for Aegis runtime deployment:
 
@@ -36,7 +36,7 @@ The output `.wasm` file will be generated at:
 
 ---
 
-## 🧪 Testing
+## Testing
 
 Run standard unit tests across the workspace:
 
@@ -46,7 +46,7 @@ cargo test --workspace
 
 ---
 
-## 📦 Cargo Package
+##  Cargo Package
 
 To generate `.crate` package archives (`aegis-api-0.1.0.crate` and `aegis-solana-0.1.0.crate`):
 
@@ -58,4 +58,4 @@ cargo package --workspace
 
 ## 📄 License
 
-Licensed under the [MIT License](LICENSE). Built for Superteam Brasil × Aegis Labs. 🇧🇷
+Licensed under the [MIT License](LICENSE). Built for Superteam Brasil × Aegis Labs. 
