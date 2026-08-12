@@ -1,4 +1,4 @@
-# Aegis Solana Plugin 🛡️⚡
+# Aegis Solana Plugin
 
 > **Notice: Official Rename**  
 > This package and repository was officially renamed from `zeroclaw-solana` / `zeroclaw-api` to **`aegis-solana`** and **`aegis-api`**.
